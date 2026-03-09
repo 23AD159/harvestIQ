@@ -1,0 +1,11 @@
+# Phase 2 ML Forecasting - Additional Dependencies
+
+# Core ML library
+prophet>=1.1.5
+
+# Data processing (if not already installed)
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Optional: For better performance
+pystan>=3.0.0

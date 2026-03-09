@@ -1,0 +1,229 @@
+/* Enhanced styles for dynamic pricing display */
+
+.govt-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+    color: white;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    box-shadow: 0 2px 4px rgba(40, 167, 69, 0.3);
+    animation: pulse-badge 2s infinite;
+}
+
+.static-badge {
+    display: inline-flex;
+    align-items: center;
+    background: #6c757d;
+    color: white;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 0.7rem;
+}
+
+@keyframes pulse-badge {
+
+    0%,
+    100% {
+        box-shadow: 0 2px 4px rgba(40, 167, 69, 0.3);
+    }
+
+    50% {
+        box-shadow: 0 2px 8px rgba(40, 167, 69, 0.5);
+    }
+}
+
+.price-breakdown {
+    margin-top: 12px;
+    padding: 12px;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    border-radius: 8px;
+    border-left: 4px solid #007bff;
+    font-size: 0.85rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.price-breakdown-summary {
+    cursor: pointer;
+    color: #007bff;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    user-select: none;
+    transition: color 0.2s;
+}
+
+.price-breakdown-summary:hover {
+    color: #0056b3;
+}
+
+.price-breakdown-content {
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid #dee2e6;
+}
+
+.price-breakdown-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px 0;
+    font-size: 0.85rem;
+}
+
+.price-breakdown-row.total {
+    margin-top: 8px;
+    padding-top: 8px;
+    border-top: 2px solid #dee2e6;
+    font-weight: 700;
+    font-size: 0.95rem;
+}
+
+.price-breakdown-label {
+    color: #495057;
+}
+
+.price-breakdown-value {
+    font-weight: 600;
+}
+
+.price-breakdown-value.positive {
+    color: #dc3545;
+}
+
+.price-breakdown-value.negative {
+    color: #28a745;
+}
+
+.price-breakdown-value.neutral {
+    color: #6c757d;
+}
+
+.confidence-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    margin-top: 6px;
+}
+
+.confidence-badge.high {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.confidence-badge.medium {
+    background: #fff3cd;
+    color: #856404;
+    border: 1px solid #ffeaa7;
+}
+
+.confidence-badge.low {
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.bounds-warning {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    color: #ffc107;
+    font-size: 0.75rem;
+    margin-left: 8px;
+}
+
+.price-cell-enhanced {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.price-main {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #212529;
+}
+
+.price-base {
+    font-size: 0.75rem;
+    color: #6c757d;
+}
+
+.dynamic-pricing-toggle {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    background: #f8f9fa;
+    border-radius: 6px;
+    margin-bottom: 12px;
+}
+
+.dynamic-pricing-toggle label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    margin: 0;
+}
+
+.dynamic-pricing-toggle input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+.price-source-indicator {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 0.7rem;
+    color: #6c757d;
+    margin-top: 2px;
+}
+
+.crop-cell-enhanced {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.crop-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.crop-name {
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .price-breakdown {
+        font-size: 0.75rem;
+        padding: 8px;
+    }
+
+    .govt-badge,
+    .static-badge {
+        font-size: 0.65rem;
+        padding: 2px 6px;
+    }
+
+    .price-breakdown-row {
+        font-size: 0.75rem;
+    }
+}

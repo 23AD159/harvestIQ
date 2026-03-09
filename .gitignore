@@ -1,0 +1,43 @@
+# General
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+backend/__pycache__/
+backend/*.pyc
+backend/venv/
+backend/env/
+backend/.env
+backend/.pytest_cache/
+backend/uploads/
+
+# Environment
+.venv/
+venv/
+
+# Logs
+*.log
+
+# Node
+node_modules/
+frontend/node_modules/
+frontend/build/
+
+# Frontend env
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# npm logs
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
